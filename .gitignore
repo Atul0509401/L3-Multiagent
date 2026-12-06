@@ -1,4 +1,4 @@
 .env
 __pycache__/
 .venv/
-*.pyc
+*.pyc# Ignore sensitive files and local Python environment
